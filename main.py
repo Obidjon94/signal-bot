@@ -74,6 +74,7 @@ def make_chart(df, sig, price, title):
     side = sig["side"]
     sl, tp = sig["sl"], sig["tp"]
     level = sig.get("level")
+    entry = sig.get("entry", price)
 
     bg = "#131722"
     fig, ax = plt.subplots(figsize=(10, 6), dpi=110)
@@ -88,29 +89,36 @@ def make_chart(df, sig, price, title):
         ax.vlines(i, l, h, color=col, linewidth=1)
         ax.bar(i, c - o, bottom=o, width=0.6, color=col)
 
-    # zonalar: kirish-SL (qizil), kirish-TP (yashil)
-    ax.axhspan(min(price, sl), max(price, sl), color="#ef5350", alpha=0.15)
-    ax.axhspan(min(price, tp), max(price, tp), color="#26a69a", alpha=0.15)
+    # zonalar signal shamidan o'ngga qarab chiziladi
+    x0 = n - 1
+    x1 = n + 16
+    for lo, hi, col in ((min(entry, sl), max(entry, sl), "#ef5350"), (min(entry, tp), max(entry, tp), "#26a69a")):
+        ax.add_patch(plt.Rectangle((x0, lo), x1 - x0, hi - lo, color=col, alpha=0.15, linewidth=0))
 
-    x_label = n + 0.5
-    for val, name, col in ((price, "KIRISH", "#ffffff"), (sl, "SL", "#ef5350"), (tp, "TP", "#26a69a")):
-        ax.hlines(val, -1, n + 0.2, color=col, linewidth=1.2)
-        ax.text(x_label, val, f" {name} {fmt(val)}", color=col, va="center", fontsize=9, fontweight="bold")
+    x_label = n + 0.8
     if level is not None:
-        ax.hlines(level, -1, n + 0.2, color="#ffa726", linewidth=1.2, linestyle="--")
-        ax.text(x_label, level, f" SATH {fmt(level)}", color="#ffa726", va="center", fontsize=9)
+        ax.hlines(level, -1, x1, color="#ffa726", linewidth=1.0, linestyle="--")
+        ax.text(0, level, f"SATH {fmt(level)}", color="#ffa726", va="bottom", fontsize=8)
+    for val, name, col in ((entry, "KIRISH", "#ffffff"), (sl, "SL", "#ef5350"), (tp, "TP", "#26a69a")):
+        ax.hlines(val, x0, x1, color=col, linewidth=1.4)
+        ax.text(x_label, val, f"{name} {fmt(val)}", color=col, va="top", fontsize=9, fontweight="bold")
 
-    ymin = min(min(lows), sl, tp, price)
-    ymax = max(max(highs), sl, tp, price)
+    if sig.get("order") == "LIMIT":
+        ax.hlines(price, -1, n + 0.5, color="#b2b5be", linewidth=0.8, linestyle=":")
+        ax.text(0, price, f"HOZIR {fmt(price)}", color="#b2b5be",
+                va="top" if price < entry else "bottom", fontsize=8)
+
+    ymin = min(min(lows), sl, tp, price, entry)
+    ymax = max(max(highs), sl, tp, price, entry)
     pad = (ymax - ymin) * 0.06
     ax.set_ylim(ymin - pad, ymax + pad)
-    ax.set_xlim(-1, n + 14)
+    ax.set_xlim(-1, x1)
 
     arrow = "BUY" if side == "BUY" else "SELL"
     ax.set_title(f"{arrow} | {title}", color="white", fontsize=12, loc="left")
     ax.tick_params(colors="#b2b5be")
     ax.set_xticks([])
-    ax.yaxis.tick_left()
+    ax.yaxis.tick_right()
     for spine in ax.spines.values():
         spine.set_color("#2a2e39")
     ax.grid(axis="y", color="#2a2e39", linewidth=0.5)
@@ -253,8 +261,15 @@ def main():
                     ]
                     if config.TREND_FILTER:
                         lines.append(f"Trend ({trend_tf}): {TREND_TEXT[trend]}")
+                    if sig.get("order") == "LIMIT":
+                        lines += [
+                            f"Buyruq: {side} LIMIT (narx yaqinlashmoqda, hali yetib kelmagan)",
+                            f"Hozirgi narx: {fmt(price)}",
+                            f"Kirish narxi: {fmt(sig['entry'])}",
+                        ]
+                    else:
+                        lines.append(f"Narx: {fmt(price)}")
                     lines += [
-                        f"Narx: {fmt(price)}",
                         f"Stop-loss: {fmt(sig['sl'])}",
                         f"Take-profit: {fmt(sig['tp'])}",
                         sig["info"],
