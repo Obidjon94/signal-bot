@@ -75,7 +75,7 @@ IMPULSE = {
     "min_body_atr": 1.0,      # impuls tanasi kamida shuncha ATR (mayda shamlarni o'tkazib yuboradi)
     "entry": "near",          # "near": narx birinchi tegadigan tana chekkasi, "far": narigi chekka
     "depart_atr": 1.0,        # narx zonadan kamida shuncha ATR uzoqlashgan bo'lsin
-    "near_atr": 0.3,          # narx zonaga qancha yaqin kelganda signal (ATR)
+    "near_atr": 1.0,          # narx zonaga shuncha ATR yaqinlashganda signal (kutilayotgan buyruq)
     "first_touch_only": True, # faqat zonaga birinchi qaytishda signal
     "sl_buffer_atr": 0.1,     # stop-loss soyadan qo'shimcha masofa (ATR)
     "min_risk_atr": 0.3,      # stop juda yaqin bo'lsa signal bermaydi
