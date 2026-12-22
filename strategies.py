@@ -127,6 +127,7 @@ def ema_cross(df, price, atr):
 # kichik sham tanasiga) qaytib kelganda, impuls tomoniga kiriladi.
 # Stop-loss: impuls yoki undan oldingi shamdan qaysining soyasi uzun bo'lsa,
 # o'sha soyaning narigi tomoniga. Take-profit: 1:3.
+# Narx zonaga yaqinlashayotganda (hali yetib kelmasdan) kutilayotgan LIMIT signal beriladi.
 
 @strategy("impulse_zone")
 def impulse_zone(df, price, atr):
@@ -200,7 +201,17 @@ def impulse_zone(df, price, atr):
         if p["first_touch_only"] and touched:
             continue
 
-        risk = abs(price - sl)
+        # narx zonaga hali yetib kelmagan bo'lsa: kutilayotgan (LIMIT) buyruq, kirish zona narxida.
+        # narx zonaga allaqachon kirgan bo'lsa: hozirgi narxda kirish (MARKET).
+        if up:
+            order = "LIMIT" if price > entry else "MARKET"
+        else:
+            order = "LIMIT" if price < entry else "MARKET"
+        fill = entry if order == "LIMIT" else price
+
+        if (up and fill <= sl) or ((not up) and fill >= sl):
+            continue
+        risk = abs(fill - sl)
         if risk < atr * p["min_risk_atr"] or risk > atr * p["max_risk_atr"]:
             continue
 
@@ -208,12 +219,15 @@ def impulse_zone(df, price, atr):
         kind = "oldingi shamni yutdi" if engulf else f"oldingi shamdan {ratio:.1f}x katta"
         if up:
             side = "BUY"
-            tp = price + risk * p["rr"]
+            tp = fill + risk * p["rr"]
             direction = "o'sish"
         else:
             side = "SELL"
-            tp = price - risk * p["rr"]
+            tp = fill - risk * p["rr"]
             direction = "tushish"
+        info = f"Impuls zona ({direction} impulsi, {kind}): {fmt(entry)}"
+        if order == "LIMIT":
+            info += f". Narx zonaga {abs(price - entry) / atr:.1f} ATR qoldi"
         return {"side": side, "sl": sl, "tp": tp, "level": entry,
-                "info": f"Impuls zona ({direction} impulsi, {kind}): {fmt(entry)}"}
+                "entry": fill, "order": order, "info": info}
     return None
