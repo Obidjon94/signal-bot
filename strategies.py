@@ -1,3 +1,4 @@
+
 # STRATEGIYALAR FAYLI
 #
 # Har bir strategiya shu ko'rinishdagi funksiya:
@@ -117,4 +118,102 @@ def ema_cross(df, price, atr):
         sl = price + atr * p["sl_atr"]
         return {"side": "SELL", "sl": sl, "tp": price - (sl - price) * p["rr"],
                 "info": f"EMA{p['fast']} EMA{p['slow']} ni yuqoridan pastga kesdi"}
+    return None
+
+
+# ------------------ 3-strategiya: impuls zona ------------------
+# Kuchli impuls sham (oldingisini yutadi yoki 2x+ katta) paydo bo'ladi.
+# Narx uzoqlashib, keyin impuls boshlangan joyga (impulsdan oldingi
+# kichik sham tanasiga) qaytib kelganda, impuls tomoniga kiriladi.
+# Stop-loss: impuls yoki undan oldingi shamdan qaysining soyasi uzun bo'lsa,
+# o'sha soyaning narigi tomoniga. Take-profit: 1:3.
+
+@strategy("impulse_zone")
+def impulse_zone(df, price, atr):
+    p = config.IMPULSE
+    d = df.tail(p["lookback"])
+    o = d["open"].tolist()
+    h = d["high"].tolist()
+    l = d["low"].tolist()
+    c = d["close"].tolist()
+    n = len(d)
+
+    for i in range(n - 1 - p["min_bars_after"], 0, -1):
+        body = abs(c[i] - o[i])
+        if body < atr * p["min_body_atr"]:
+            continue
+        prev_body = abs(c[i - 1] - o[i - 1])
+        engulf = max(o[i], c[i]) >= h[i - 1] and min(o[i], c[i]) <= l[i - 1]
+        big = body >= p["size_mult"] * prev_body
+        if not (engulf or big):
+            continue
+
+        up = c[i] > o[i]
+        b_top = max(o[i - 1], c[i - 1])
+        b_bot = min(o[i - 1], c[i - 1])
+        if p["entry"] == "near":
+            entry = b_top if up else b_bot
+        else:
+            entry = b_bot if up else b_top
+
+        if up:
+            wick_imp = min(o[i], c[i]) - l[i]
+            wick_base = b_bot - l[i - 1]
+            ref = l[i] if wick_imp > wick_base else l[i - 1]
+            sl = ref - atr * p["sl_buffer_atr"]
+        else:
+            wick_imp = h[i] - max(o[i], c[i])
+            wick_base = h[i - 1] - b_top
+            ref = h[i] if wick_imp > wick_base else h[i - 1]
+            sl = ref + atr * p["sl_buffer_atr"]
+
+        after_h = h[i + 1:]
+        after_l = l[i + 1:]
+        after_c = c[i + 1:]
+        depart = p["depart_atr"] * atr
+
+        if up:
+            if max(after_h) - entry < depart:
+                continue
+            if min(after_c) <= sl:
+                continue
+            k = next(j for j, v in enumerate(after_h) if v - entry >= depart)
+            touched = any(v <= entry for v in after_l[k + 1:])
+            near = atr * p["near_atr"]
+            if not (b_bot - 0.2 * atr <= price <= entry + near):
+                continue
+            if price <= sl:
+                continue
+        else:
+            if entry - min(after_l) < depart:
+                continue
+            if max(after_c) >= sl:
+                continue
+            k = next(j for j, v in enumerate(after_l) if entry - v >= depart)
+            touched = any(v >= entry for v in after_h[k + 1:])
+            near = atr * p["near_atr"]
+            if not (entry - near <= price <= b_top + 0.2 * atr):
+                continue
+            if price >= sl:
+                continue
+
+        if p["first_touch_only"] and touched:
+            continue
+
+        risk = abs(price - sl)
+        if risk < atr * p["min_risk_atr"] or risk > atr * p["max_risk_atr"]:
+            continue
+
+        ratio = body / prev_body if prev_body > 0 else 99.0
+        kind = "oldingi shamni yutdi" if engulf else f"oldingi shamdan {ratio:.1f}x katta"
+        if up:
+            side = "BUY"
+            tp = price + risk * p["rr"]
+            direction = "o'sish"
+        else:
+            side = "SELL"
+            tp = price - risk * p["rr"]
+            direction = "tushish"
+        return {"side": side, "sl": sl, "tp": tp, "level": entry,
+                "info": f"Impuls zona ({direction} impulsi, {kind}): {fmt(entry)}"}
     return None
