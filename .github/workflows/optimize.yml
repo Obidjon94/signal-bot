@@ -1,0 +1,27 @@
+name: Optimize
+
+on:
+  workflow_dispatch:
+    inputs:
+      n_combos:
+        description: "Nechta sozlama sinalsin"
+        default: "60"
+
+permissions:
+  contents: read
+
+jobs:
+  optimize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - run: python optimize.py
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
+          N_COMBOS: ${{ github.event.inputs.n_combos }}
