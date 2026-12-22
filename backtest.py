@@ -1,3 +1,4 @@
+
 # BACKTEST: strategiyalarni tarixiy ma'lumotda sinab, natijani Telegram'ga yuboradi.
 # GitHub Actions'da qo'lda ishga tushiriladi (backtest.yml).
 
@@ -26,6 +27,7 @@ BT = {
 
 START = 100          # birinchi shu shamlar tahlilsiz o'tkazib yuboriladi
 MAX_HOLD = 150       # bitim shuncha shamda yopilmasa, joriy narxda yopiladi
+LIMIT_EXPIRE = 12    # kutilayotgan buyruq shuncha shamda to'lmasa, bekor bo'ladi
 RISK_PCT = 1.0       # har bitimda balansning necha foizi xavf ostida (taxminiy hisob uchun)
 
 _cache = {}
@@ -127,6 +129,37 @@ def resolve(df, t, sig, entry):
     return move / risk
 
 
+def resolve_limit(df, t, sig, entry):
+    sl, tp = sig["sl"], sig["tp"]
+    buy = sig["side"] == "BUY"
+    if abs(entry - sl) <= 0:
+        return None
+    hi = df["high"].values
+    lo = df["low"].values
+    fill = None
+    for j in range(t + 1, min(t + LIMIT_EXPIRE, len(df) - 1) + 1):
+        if buy:
+            if lo[j] <= entry:
+                fill = j
+                break
+            if hi[j] >= tp:          # to'lmasdan TP ga yetib ketdi: bitim bo'lmaydi
+                return None
+        else:
+            if hi[j] >= entry:
+                fill = j
+                break
+            if lo[j] <= tp:
+                return None
+    if fill is None:
+        return None
+    # to'ldirilgan shamda faqat SL tekshiriladi (ehtiyotkor hisob)
+    if buy and lo[fill] <= sl:
+        return -1.0
+    if (not buy) and hi[fill] >= sl:
+        return -1.0
+    return resolve(df, fill, sig, entry)
+
+
 def simulate(df, sigs, use_filter):
     last_bar = {}
     trades = []
@@ -143,7 +176,11 @@ def simulate(df, sigs, use_filter):
         if t - last_bar.get(key, -10 ** 9) < config.COOLDOWN_BARS:
             continue
         last_bar[key] = t
-        r = resolve(df, t, sig, price)
+        entry = sig.get("entry", price)
+        if sig.get("order") == "LIMIT":
+            r = resolve_limit(df, t, sig, entry)
+        else:
+            r = resolve(df, t, sig, entry)
         if r is None:
             continue
         trades.append((df.index[t], r))
