@@ -182,10 +182,10 @@
    "sl": 3598.6743931361607,
    "tp": 3612.8509207589286,
    "ts": 1798488839,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "win",
+   "r": 2.0,
+   "net": 1.937,
+   "end_ts": 1798499700
   },
   {
    "id": "XAUUSD (Oltin)|4h|reversal|BUY|1798488839",
