@@ -19,7 +19,7 @@ TIMEFRAMES = ["15m", "1h", "4h"]
 # Qaysi strategiyalar ishlasin. Mavjudlari: "levels", "ema_cross", "impulse_zone"
 # Faqat o'zingizning strategiyangiz kerak bo'lsa: STRATEGIES = ["impulse_zone"]
 
-STRATEGIES = ["level_bounce", "swing_return", "impulse_zone"]
+STRATEGIES = ["level_bounce", "swing_return", "impulse_zone", "reversal"]
 # ---------------- TREND FILTRI ----------------
 # True bo'lsa: o'sish trendida faqat BUY, tushish trendida faqat SELL signal beradi.
 TREND_FILTER = True

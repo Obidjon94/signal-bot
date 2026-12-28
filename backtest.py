@@ -12,6 +12,9 @@ import requests
 import yfinance as yf
 
 import config
+import level_bounce  # noqa: F401
+import reversal  # noqa: F401
+import swing_strategy  # noqa: F401
 from strategies import REGISTRY, calc_atr, ema
 
 TOKEN = os.environ.get("TELEGRAM_TOKEN", "")
@@ -165,7 +168,7 @@ def simulate(df, sigs, use_filter):
     trades = []
     for t, strat, sig, trend, price in sigs:
         side = sig["side"]
-        if use_filter and config.TREND_FILTER:
+        if use_filter and config.TREND_FILTER and not sig.get("counter_trend"):
             if trend is None:
                 continue
             if trend == "SIDE" and not config.ALLOW_SIDEWAYS:

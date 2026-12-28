@@ -12,7 +12,7 @@ JOURNAL_FILE = "journal.json"
 LIMIT_EXPIRE_BARS = 12     # kutilayotgan buyruq shuncha shamda to'lmasa, bekor bo'ladi
 MAX_HOLD_BARS = 150        # bitim shuncha shamda yopilmasa, joriy narxda yopiladi
 REPORT_EVERY_DAYS = 7
-KEEP_CLOSED = 600
+KEEP_CLOSED = 100000      # natijalar o'chib ketmasligi uchun
 TZ_LOCAL = timezone(timedelta(hours=5))   # Toshkent vaqti
 
 

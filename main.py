@@ -244,7 +244,7 @@ def main():
                         continue
                     side = sig["side"]
 
-                    if config.TREND_FILTER:
+                    if config.TREND_FILTER and not sig.get("counter_trend"):
                         if trend == "SIDE" and not config.ALLOW_SIDEWAYS:
                             continue
                         if (trend == "UP" and side == "SELL") or (trend == "DOWN" and side == "BUY"):
