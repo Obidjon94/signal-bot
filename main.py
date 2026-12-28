@@ -1,8 +1,7 @@
-"""
-Forex / Oltin signal bot (GitHub Actions uchun).
-Har ishga tushganda bir marta tekshiradi, signal bo'lsa Telegram'ga yuboradi va to'xtaydi.
-Qayta ishga tushirishni GitHub Actions o'zi qiladi (bot.yml).
-"""
+# Forex / Oltin signal bot (GitHub Actions uchun).
+# Har ishga tushganda bir marta tekshiradi, signal bo'lsa Telegram'ga yuboradi va to'xtaydi.
+# Qayta ishga tushirishni GitHub Actions o'zi qiladi (bot.yml).
+# Yuborilgan signallar journal.py orqali jurnalga yoziladi (haftalik xulosa).
 
 import io
 import json
@@ -18,6 +17,7 @@ import requests
 import yfinance as yf
 
 import config
+import journal
 from strategies import REGISTRY, calc_atr, ema, fmt
 
 TOKEN = os.environ.get("TELEGRAM_TOKEN", "")
@@ -203,6 +203,7 @@ def main():
             sys.exit(1)
 
     state = load_state()
+    jr = journal.load()
     now_ts = datetime.now(timezone.utc).timestamp()
     sent = 0
 
@@ -291,8 +292,23 @@ def main():
                     if ok:
                         state[key] = now_ts
                         sent += 1
+                        try:
+                            journal.log_signal(jr, sym_name, ticker, tf, strat, sig, price, now_ts)
+                        except Exception as e:
+                            print(f"Jurnalga yozib bo'lmadi: {e}")
             except Exception as e:
                 print(f"{sym_name} {tf} xatosi: {e}")
+
+    # jurnal: ochiq bitimlar natijasini yangilaydi, haftada bir marta xulosa yuboradi
+    try:
+        force = os.environ.get("SEND_REPORT", "").lower() in ("1", "true")
+        journal.update_and_report(jr, fetch, {k: v["minutes"] for k, v in TF.items()}, send_telegram, now_ts, force)
+    except Exception as e:
+        print(f"Jurnal xatosi: {e}")
+    try:
+        journal.save(jr)
+    except Exception as e:
+        print(f"Jurnalni saqlab bo'lmadi: {e}")
 
     save_state(state)
     print(f"Tayyor. Yuborilgan signallar: {sent}")
