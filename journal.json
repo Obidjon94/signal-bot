@@ -301,10 +301,10 @@
    "sl": 1.277637357371194,
    "tp": 1.2764854533331733,
    "ts": 1798499039,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.391,
+   "end_ts": 1798501500
   },
   {
    "id": "USDJPY|15m|reversal|BUY|1798500840",
