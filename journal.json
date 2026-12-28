@@ -169,6 +169,40 @@
    "r": null,
    "net": null,
    "end_ts": null
+  },
+  {
+   "id": "XAUUSD (Oltin)|15m|reversal|BUY|1798488839",
+   "sym": "XAUUSD (Oltin)",
+   "ticker": "GC=F",
+   "tf": "15m",
+   "strat": "reversal",
+   "side": "BUY",
+   "order": "MARKET",
+   "entry": 3603.39990234375,
+   "sl": 3598.6743931361607,
+   "tp": 3612.8509207589286,
+   "ts": 1798488839,
+   "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
+  },
+  {
+   "id": "XAUUSD (Oltin)|4h|reversal|BUY|1798488839",
+   "sym": "XAUUSD (Oltin)",
+   "ticker": "GC=F",
+   "tf": "4h",
+   "strat": "reversal",
+   "side": "BUY",
+   "order": "LIMIT",
+   "entry": 3593.9251098632812,
+   "sl": 3576.6700927734373,
+   "tp": 3628.435144042969,
+   "ts": 1798488839,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
