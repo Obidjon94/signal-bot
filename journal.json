@@ -250,10 +250,10 @@
    "sl": 1.2769263012068612,
    "tp": 1.278592780658177,
    "ts": 1798492740,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.27,
+   "end_ts": 1798497900
   },
   {
    "id": "XAUUSD (Oltin)|15m|reversal|SELL|1798493639",
@@ -284,10 +284,10 @@
    "sl": 1.0669609495571681,
    "tp": 1.0688112599509103,
    "ts": 1798496339,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.195,
+   "end_ts": 1798497900
   }
  ],
  "last_report": 1798437988
