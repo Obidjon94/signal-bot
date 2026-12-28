@@ -267,10 +267,10 @@
    "sl": 3614.6186139787947,
    "tp": 3606.023679896764,
    "ts": 1798493639,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798498800
   },
   {
    "id": "EURUSD|15m|reversal|BUY|1798496339",
