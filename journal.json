@@ -33,6 +33,23 @@
    "r": null,
    "net": null,
    "end_ts": 1798448400
+  },
+  {
+   "id": "EURUSD|15m|impulse_zone|SELL|1798480671",
+   "sym": "EURUSD",
+   "ticker": "EURUSD=X",
+   "tf": "15m",
+   "strat": "impulse_zone",
+   "side": "SELL",
+   "order": "LIMIT",
+   "entry": 1.0673497915267944,
+   "sl": 1.0678479714053017,
+   "tp": 1.0658552518912725,
+   "ts": 1798480671,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
