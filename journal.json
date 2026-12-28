@@ -1,4 +1,39 @@
 {
- "entries": [],
+ "entries": [
+  {
+   "id": "EURUSD|15m|levels|SELL|1798439646",
+   "sym": "EURUSD",
+   "ticker": "EURUSD=X",
+   "tf": "15m",
+   "strat": "levels",
+   "side": "SELL",
+   "order": "MARKET",
+   "entry": 1.0697474479675293,
+   "sl": 1.0702480191276187,
+   "tp": 1.0687463056473505,
+   "ts": 1798439646,
+   "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
+  },
+  {
+   "id": "GBPUSD|1h|impulse_zone|SELL|1798439646",
+   "sym": "GBPUSD",
+   "ticker": "GBPUSD=X",
+   "tf": "1h",
+   "strat": "impulse_zone",
+   "side": "SELL",
+   "order": "LIMIT",
+   "entry": 1.2785271406173706,
+   "sl": 1.2795939896787916,
+   "tp": 1.2753265934331077,
+   "ts": 1798439646,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
+  }
+ ],
  "last_report": 1798437988
 }
