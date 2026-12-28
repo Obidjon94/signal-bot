@@ -339,6 +339,40 @@
    "r": null,
    "net": null,
    "end_ts": null
+  },
+  {
+   "id": "EURUSD|15m|swing_return|SELL|1798501740",
+   "sym": "EURUSD",
+   "ticker": "EURUSD=X",
+   "tf": "15m",
+   "strat": "swing_return",
+   "side": "SELL",
+   "order": "LIMIT",
+   "entry": 1.067463755607605,
+   "sl": 1.067720854282379,
+   "tp": 1.0666924595832827,
+   "ts": 1798501740,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
+  },
+  {
+   "id": "XAUUSD (Oltin)|15m|impulse_zone|SELL|1798501740",
+   "sym": "XAUUSD (Oltin)",
+   "ticker": "GC=F",
+   "tf": "15m",
+   "strat": "impulse_zone",
+   "side": "SELL",
+   "order": "LIMIT",
+   "entry": 3619.300048828125,
+   "sl": 3623.576379394531,
+   "tp": 3606.4710571289065,
+   "ts": 1798501740,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
