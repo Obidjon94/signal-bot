@@ -97,10 +97,10 @@
    "sl": 162.74346575055804,
    "tp": 162.46007472446985,
    "ts": 1798484639,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.127,
+   "end_ts": 1798490700
   },
   {
    "id": "USDJPY|4h|reversal|SELL|1798484639",
