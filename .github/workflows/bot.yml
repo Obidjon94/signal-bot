@@ -1,8 +1,11 @@
 name: Signal bot
 
+# GitHub jadvalli ishlarni kechiktiradi (ba'zan soatlab), shuning uchun bitta ish
+# ishga tushib, o'zi har 5 daqiqada tekshiradi (~5.5 soat). Jadval faqat keyingisini boshlaydi:
+# u navbatda turadi va oldingisi tugagach darhol ishlaydi.
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "*/30 * * * 0-5"    # shanba kuni bozor yopiq
   workflow_dispatch:
     inputs:
       send_test:
@@ -22,9 +25,11 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -33,18 +38,31 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: Botni ishga tushirish
-        run: python run_bot.py
+      - name: Botni har 5 daqiqada ishga tushirish
+        run: |
+          git config user.name "signal-bot"
+          git config user.email "bot@users.noreply.github.com"
+          end=$((SECONDS + 340 * 60))
+          fails=0
+          while [ $SECONDS -lt $end ] && [ "$(date -u +%u)" != "6" ]; do
+            start=$SECONDS
+            git pull -q --rebase || { git rebase --abort; git fetch -q && git reset -q --hard origin/main; } || true
+            if timeout 240 python run_bot.py; then fails=0; else fails=$((fails + 1)); fi
+            git add state.json
+            if [ -f journal.json ]; then git add journal.json; fi
+            if ! git diff --staged --quiet; then
+              git commit -qm "state" || true
+              git push -q || { git pull -q --rebase && git push -q; } || echo "Holatni yuklab bo'lmadi"
+            fi
+            # ketma-ket 5 marta xato bo'lsa, ish qizil bo'lib to'xtaydi
+            if [ $fails -ge 5 ]; then exit 1; fi
+            SEND_TEST=false
+            SEND_REPORT=false
+            wait=$((300 - (SECONDS - start)))
+            if [ $wait -gt 0 ]; then sleep $wait; fi
+          done
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           CHAT_ID: ${{ secrets.CHAT_ID }}
           SEND_TEST: ${{ github.event.inputs.send_test }}
           SEND_REPORT: ${{ github.event.inputs.send_report }}
-
-      - name: Holatni saqlash
-        run: |
-          git config user.name "signal-bot"
-          git config user.email "bot@users.noreply.github.com"
-          git add state.json
-          if [ -f journal.json ]; then git add journal.json; fi
-          git diff --staged --quiet || (git commit -m "state" && git push)
