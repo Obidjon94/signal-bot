@@ -590,7 +590,7 @@
    "sl": 162.60480662754603,
    "tp": 162.77756009783067,
    "ts": 1798513478,
-   "status": "pending",
+   "status": "open",
    "r": null,
    "net": null,
    "end_ts": null
@@ -607,10 +607,10 @@
    "sl": 162.8133817400251,
    "tp": 162.66233117239815,
    "ts": 1798514078,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798517700
   },
   {
    "id": "USDJPY|1h|reversal|SELL|1798514978",
@@ -624,10 +624,10 @@
    "sl": 162.9394308907645,
    "tp": 162.65143345424113,
    "ts": 1798514978,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798516800
   },
   {
    "id": "GBPUSD|15m|reversal|BUY|1798515278",
@@ -658,7 +658,7 @@
    "sl": 1.2783282458782197,
    "tp": 1.277228397130966,
    "ts": 1798517078,
-   "status": "pending",
+   "status": "open",
    "r": null,
    "net": null,
    "end_ts": null
