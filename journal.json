@@ -1610,10 +1610,10 @@
    "sl": 3549.34423828125,
    "tp": 3558.3292236328125,
    "ts": 1798576880,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.1,
+   "end_ts": 1798577100
   },
   {
    "id": "USDJPY|15m|impulse_zone|BUY|1798577180",
