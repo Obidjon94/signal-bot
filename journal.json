@@ -679,6 +679,23 @@
    "r": null,
    "net": null,
    "end_ts": null
+  },
+  {
+   "id": "GBPUSD|1h|reversal|BUY|1798520678",
+   "sym": "GBPUSD",
+   "ticker": "GBPUSD=X",
+   "tf": "1h",
+   "strat": "reversal",
+   "side": "BUY",
+   "order": "MARKET",
+   "entry": 1.2782166004180908,
+   "sl": 1.276509668145861,
+   "tp": 1.2816304649625505,
+   "ts": 1798520678,
+   "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
