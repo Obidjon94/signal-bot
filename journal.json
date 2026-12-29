@@ -675,10 +675,10 @@
    "sl": 1.278987124988011,
    "tp": 1.277933660575322,
    "ts": 1798519477,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798520400
   },
   {
    "id": "GBPUSD|1h|reversal|BUY|1798520678",
