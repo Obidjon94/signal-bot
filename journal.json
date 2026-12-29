@@ -1185,10 +1185,10 @@
    "sl": 162.8131877354213,
    "tp": 162.69573702130998,
    "ts": 1798550153,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798553700
   },
   {
    "id": "EURUSD|15m|impulse_zone|SELL|1798551653",
