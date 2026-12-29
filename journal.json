@@ -1376,6 +1376,23 @@
    "r": null,
    "net": null,
    "end_ts": null
+  },
+  {
+   "id": "GBPUSD|1h|level_bounce|SELL|1798559153",
+   "sym": "GBPUSD",
+   "ticker": "GBPUSD=X",
+   "tf": "1h",
+   "strat": "level_bounce",
+   "side": "SELL",
+   "order": "MARKET",
+   "entry": 1.2796560525894165,
+   "sl": 1.2815423267228263,
+   "tp": 1.275883504322597,
+   "ts": 1798559153,
+   "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
