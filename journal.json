@@ -114,7 +114,7 @@
    "sl": 162.96363133021762,
    "tp": 162.42152927943644,
    "ts": 1798484639,
-   "status": "pending",
+   "status": "open",
    "r": null,
    "net": null,
    "end_ts": null
@@ -562,23 +562,6 @@
    "end_ts": 1798515000
   },
   {
-   "id": "EURUSD|1h|reversal|SELL|1798513478",
-   "sym": "EURUSD",
-   "ticker": "EURUSD=X",
-   "tf": "1h",
-   "strat": "reversal",
-   "side": "SELL",
-   "order": "MARKET",
-   "entry": 1.067121982574463,
-   "sl": 1.0682942935398647,
-   "tp": 1.0647773606436592,
-   "ts": 1798513478,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
-  },
-  {
    "id": "USDJPY|15m|impulse_zone|BUY|1798513478",
    "sym": "USDJPY",
    "ticker": "USDJPY=X",
@@ -589,6 +572,23 @@
    "entry": 162.6479949951172,
    "sl": 162.60480662754603,
    "tp": 162.77756009783067,
+   "ts": 1798513478,
+   "status": "win",
+   "r": 3.0,
+   "net": 2.722,
+   "end_ts": 1798522200
+  },
+  {
+   "id": "EURUSD|1h|reversal|SELL|1798513478",
+   "sym": "EURUSD",
+   "ticker": "EURUSD=X",
+   "tf": "1h",
+   "strat": "reversal",
+   "side": "SELL",
+   "order": "MARKET",
+   "entry": 1.067121982574463,
+   "sl": 1.0682942935398647,
+   "tp": 1.0647773606436592,
    "ts": 1798513478,
    "status": "open",
    "r": null,
@@ -709,10 +709,10 @@
    "sl": 162.6055402483259,
    "tp": 162.8559055873326,
    "ts": 1798521578,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "win",
+   "r": 2.0,
+   "net": 1.856,
+   "end_ts": 1798522200
   }
  ],
  "last_report": 1798437988
