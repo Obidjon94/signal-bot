@@ -1508,10 +1508,10 @@
    "sl": 162.81421617780413,
    "tp": 162.68596681867325,
    "ts": 1798568180,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798579800
   },
   {
    "id": "EURUSD|15m|reversal|BUY|1798571780",
@@ -1610,7 +1610,7 @@
    "sl": 3549.34423828125,
    "tp": 3558.3292236328125,
    "ts": 1798576880,
-   "status": "pending",
+   "status": "open",
    "r": null,
    "net": null,
    "end_ts": null
@@ -1645,6 +1645,23 @@
    "tp": 162.6957144601005,
    "ts": 1798578980,
    "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
+  },
+  {
+   "id": "USDJPY|15m|reversal|BUY|1798579880",
+   "sym": "USDJPY",
+   "ticker": "USDJPY=X",
+   "tf": "15m",
+   "strat": "reversal",
+   "side": "BUY",
+   "order": "MARKET",
+   "entry": 162.73699951171875,
+   "sl": 162.698579624721,
+   "tp": 162.81383928571427,
+   "ts": 1798579880,
+   "status": "open",
    "r": null,
    "net": null,
    "end_ts": null
