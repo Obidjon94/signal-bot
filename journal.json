@@ -1495,6 +1495,23 @@
    "r": null,
    "net": null,
    "end_ts": null
+  },
+  {
+   "id": "USDJPY|15m|reversal|SELL|1798568180",
+   "sym": "USDJPY",
+   "ticker": "USDJPY=X",
+   "tf": "15m",
+   "strat": "reversal",
+   "side": "SELL",
+   "order": "LIMIT",
+   "entry": 162.77146639142717,
+   "sl": 162.81421617780413,
+   "tp": 162.68596681867325,
+   "ts": 1798568180,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
