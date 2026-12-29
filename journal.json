@@ -1151,10 +1151,10 @@
    "sl": 1.0700375131198339,
    "tp": 1.0684199656758988,
    "ts": 1798544453,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798544700
   }
  ],
  "last_report": 1798437988
