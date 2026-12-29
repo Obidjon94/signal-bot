@@ -1763,10 +1763,10 @@
    "sl": 1.272260142857143,
    "tp": 1.273098642857143,
    "ts": 1798586202,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798587000
   }
  ],
  "last_report": 1798437988
