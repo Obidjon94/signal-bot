@@ -335,10 +335,10 @@
    "sl": 3604.7471435546877,
    "tp": 3634.3060058593746,
    "ts": 1798501440,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "win",
+   "r": 2.0,
+   "net": 1.97,
+   "end_ts": 1798528500
   },
   {
    "id": "EURUSD|15m|swing_return|SELL|1798501740",
