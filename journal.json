@@ -46,10 +46,10 @@
    "sl": 1.0678479714053017,
    "tp": 1.0658552518912725,
    "ts": 1798480671,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.241,
+   "end_ts": 1798506000
   },
   {
    "id": "USDJPY|1h|reversal|SELL|1798482840",
@@ -131,10 +131,10 @@
    "sl": 1.2781971412045614,
    "tp": 1.2759890207222533,
    "ts": 1798485539,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.272,
+   "end_ts": 1798506000
   },
   {
    "id": "GBPUSD|1h|reversal|BUY|1798488239",
@@ -386,10 +386,10 @@
    "sl": 1.067978310585022,
    "tp": 1.0673632264137267,
    "ts": 1798502340,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.585,
+   "end_ts": 1798506000
   },
   {
    "id": "XAUUSD (Oltin)|1h|reversal|BUY|1798503281",
