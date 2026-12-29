@@ -1100,10 +1100,10 @@
    "sl": 3591.7843854631697,
    "tp": 3616.099363490514,
    "ts": 1798541123,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.037,
+   "end_ts": 1798552800
   },
   {
    "id": "USDJPY|15m|reversal|SELL|1798542923",
