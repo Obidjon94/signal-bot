@@ -437,10 +437,10 @@
    "sl": 1.277603156226022,
    "tp": 1.280375109400068,
    "ts": 1798507178,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.162,
+   "end_ts": 1798513200
   },
   {
    "id": "GBPUSD|4h|swing_return|SELL|1798507178",
