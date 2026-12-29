@@ -66,3 +66,4 @@ jobs:
           CHAT_ID: ${{ secrets.CHAT_ID }}
           SEND_TEST: ${{ github.event.inputs.send_test }}
           SEND_REPORT: ${{ github.event.inputs.send_report }}
+          TWELVEDATA_KEY: ${{ secrets.TWELVEDATA_KEY }} 
