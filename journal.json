@@ -811,10 +811,10 @@
    "sl": 1.2785064697265625,
    "tp": 1.275628423690796,
    "ts": 1798526720,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.156,
+   "end_ts": 1798532100
   },
   {
    "id": "USDJPY|15m|reversal|SELL|1798526720",
@@ -845,10 +845,10 @@
    "sl": 162.61009020124163,
    "tp": 162.7377225603376,
    "ts": 1798531221,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.376,
+   "end_ts": 1798532100
   },
   {
    "id": "EURUSD|15m|reversal|SELL|1798531521",
@@ -862,10 +862,10 @@
    "sl": 1.0673008833612714,
    "tp": 1.0650568655558996,
    "ts": 1798531521,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.16,
+   "end_ts": 1798532100
   },
   {
    "id": "GBPUSD|15m|reversal|BUY|1798531521",
@@ -879,10 +879,10 @@
    "sl": 1.276605180331639,
    "tp": 1.2775897298540388,
    "ts": 1798531521,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798532100
   },
   {
    "id": "XAUUSD (Oltin)|4h|impulse_zone|SELL|1798531822",
@@ -930,6 +930,57 @@
    "sl": 162.566794695173,
    "tp": 162.69489528111043,
    "ts": 1798532122,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
+  },
+  {
+   "id": "EURUSD|15m|swing_return|SELL|1798532422",
+   "sym": "EURUSD",
+   "ticker": "EURUSD=X",
+   "tf": "15m",
+   "strat": "swing_return",
+   "side": "SELL",
+   "order": "MARKET",
+   "entry": 1.0679197311401367,
+   "sl": 1.0681859987122673,
+   "tp": 1.067120928423745,
+   "ts": 1798532422,
+   "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
+  },
+  {
+   "id": "EURUSD|1h|swing_return|SELL|1798532422",
+   "sym": "EURUSD",
+   "ticker": "EURUSD=X",
+   "tf": "1h",
+   "strat": "swing_return",
+   "side": "SELL",
+   "order": "MARKET",
+   "entry": 1.0679197311401367,
+   "sl": 1.0682006631578718,
+   "tp": 1.0670769350869316,
+   "ts": 1798532422,
+   "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
+  },
+  {
+   "id": "XAUUSD (Oltin)|15m|reversal|SELL|1798532422",
+   "sym": "XAUUSD (Oltin)",
+   "ticker": "GC=F",
+   "tf": "15m",
+   "strat": "reversal",
+   "side": "SELL",
+   "order": "LIMIT",
+   "entry": 3631.467755998884,
+   "sl": 3636.2727608816963,
+   "tp": 3621.8577462332596,
+   "ts": 1798532422,
    "status": "pending",
    "r": null,
    "net": null,
