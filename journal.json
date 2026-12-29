@@ -1325,6 +1325,40 @@
    "r": null,
    "net": null,
    "end_ts": null
+  },
+  {
+   "id": "EURUSD|15m|reversal|SELL|1798554953",
+   "sym": "EURUSD",
+   "ticker": "EURUSD=X",
+   "tf": "15m",
+   "strat": "reversal",
+   "side": "SELL",
+   "order": "LIMIT",
+   "entry": 1.068996821131025,
+   "sl": 1.069407330240522,
+   "tp": 1.068175802912031,
+   "ts": 1798554953,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
+  },
+  {
+   "id": "USDJPY|15m|impulse_zone|BUY|1798554953",
+   "sym": "USDJPY",
+   "ticker": "USDJPY=X",
+   "tf": "15m",
+   "strat": "impulse_zone",
+   "side": "BUY",
+   "order": "LIMIT",
+   "entry": 162.6179962158203,
+   "sl": 162.59861820765903,
+   "tp": 162.67613024030416,
+   "ts": 1798554953,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
