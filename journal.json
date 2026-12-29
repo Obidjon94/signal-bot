@@ -1083,10 +1083,10 @@
    "sl": 162.6796582903181,
    "tp": 162.85470319475445,
    "ts": 1798541123,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.206,
+   "end_ts": 1798543800
   },
   {
    "id": "XAUUSD (Oltin)|1h|reversal|BUY|1798541123",
@@ -1134,6 +1134,23 @@
    "sl": 3596.2143903459823,
    "tp": 3610.764317103795,
    "ts": 1798543823,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
+  },
+  {
+   "id": "EURUSD|15m|impulse_zone|SELL|1798544453",
+   "sym": "EURUSD",
+   "ticker": "EURUSD=X",
+   "tf": "15m",
+   "strat": "impulse_zone",
+   "side": "SELL",
+   "order": "LIMIT",
+   "entry": 1.06963312625885,
+   "sl": 1.0700375131198339,
+   "tp": 1.0684199656758988,
+   "ts": 1798544453,
    "status": "pending",
    "r": null,
    "net": null,
