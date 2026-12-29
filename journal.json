@@ -883,6 +883,23 @@
    "r": null,
    "net": null,
    "end_ts": null
+  },
+  {
+   "id": "XAUUSD (Oltin)|4h|impulse_zone|SELL|1798531822",
+   "sym": "XAUUSD (Oltin)",
+   "ticker": "GC=F",
+   "tf": "4h",
+   "strat": "impulse_zone",
+   "side": "SELL",
+   "order": "LIMIT",
+   "entry": 3644.800048828125,
+   "sl": 3654.7500017438615,
+   "tp": 3614.9501900809155,
+   "ts": 1798531822,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
