@@ -424,6 +424,40 @@
    "r": null,
    "net": null,
    "end_ts": 1798504200
+  },
+  {
+   "id": "GBPUSD|15m|reversal|BUY|1798507178",
+   "sym": "GBPUSD",
+   "ticker": "GBPUSD=X",
+   "tf": "15m",
+   "strat": "reversal",
+   "side": "BUY",
+   "order": "MARKET",
+   "entry": 1.2785271406173706,
+   "sl": 1.277603156226022,
+   "tp": 1.280375109400068,
+   "ts": 1798507178,
+   "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
+  },
+  {
+   "id": "GBPUSD|4h|swing_return|SELL|1798507178",
+   "sym": "GBPUSD",
+   "ticker": "GBPUSD=X",
+   "tf": "4h",
+   "strat": "swing_return",
+   "side": "SELL",
+   "order": "LIMIT",
+   "entry": 1.2798361778259277,
+   "sl": 1.2824880489281245,
+   "tp": 1.2718805645193374,
+   "ts": 1798507178,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
