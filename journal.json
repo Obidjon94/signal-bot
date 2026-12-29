@@ -590,10 +590,10 @@
    "sl": 1.0682942935398647,
    "tp": 1.0647773606436592,
    "ts": 1798513478,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.102,
+   "end_ts": 1798542000
   },
   {
    "id": "USDJPY|15m|reversal|SELL|1798514078",
@@ -1049,10 +1049,10 @@
    "sl": 1.0683173137051718,
    "tp": 1.0671833166054319,
    "ts": 1798539623,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.423,
+   "end_ts": 1798542000
   },
   {
    "id": "EURUSD|15m|reversal|SELL|1798539623",
@@ -1066,10 +1066,10 @@
    "sl": 1.0683726463999068,
    "tp": 1.067210659810475,
    "ts": 1798539623,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.31,
+   "end_ts": 1798542000
   },
   {
    "id": "USDJPY|15m|reversal|BUY|1798541123",
