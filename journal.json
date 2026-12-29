@@ -352,10 +352,10 @@
    "sl": 1.067720854282379,
    "tp": 1.0666924595832827,
    "ts": 1798501740,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.467,
+   "end_ts": 1798502400
   },
   {
    "id": "XAUUSD (Oltin)|15m|impulse_zone|SELL|1798501740",
@@ -386,7 +386,7 @@
    "sl": 1.067978310585022,
    "tp": 1.0673632264137267,
    "ts": 1798502340,
-   "status": "pending",
+   "status": "open",
    "r": null,
    "net": null,
    "end_ts": null
