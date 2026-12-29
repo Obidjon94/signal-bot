@@ -199,10 +199,10 @@
    "sl": 3576.6700927734373,
    "tp": 3628.435144042969,
    "ts": 1798488839,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798502400
   },
   {
    "id": "USDJPY|15m|reversal|BUY|1798489139",
@@ -645,6 +645,23 @@
    "r": null,
    "net": null,
    "end_ts": 1798515900
+  },
+  {
+   "id": "GBPUSD|15m|impulse_zone|SELL|1798517078",
+   "sym": "GBPUSD",
+   "ticker": "GBPUSD=X",
+   "tf": "15m",
+   "strat": "impulse_zone",
+   "side": "SELL",
+   "order": "LIMIT",
+   "entry": 1.2780532836914062,
+   "sl": 1.2783282458782197,
+   "tp": 1.277228397130966,
+   "ts": 1798517078,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
