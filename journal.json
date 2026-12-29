@@ -713,6 +713,40 @@
    "r": 2.0,
    "net": 1.856,
    "end_ts": 1798522200
+  },
+  {
+   "id": "EURUSD|15m|impulse_zone|SELL|1798523723",
+   "sym": "EURUSD",
+   "ticker": "EURUSD=X",
+   "tf": "15m",
+   "strat": "impulse_zone",
+   "side": "SELL",
+   "order": "MARKET",
+   "entry": 1.0673497915267944,
+   "sl": 1.0676004954746792,
+   "tp": 1.0665976796831402,
+   "ts": 1798523723,
+   "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
+  },
+  {
+   "id": "XAUUSD (Oltin)|15m|reversal|SELL|1798523723",
+   "sym": "XAUUSD (Oltin)",
+   "ticker": "GC=F",
+   "tf": "15m",
+   "strat": "reversal",
+   "side": "SELL",
+   "order": "LIMIT",
+   "entry": 3625.407200404576,
+   "sl": 3630.8571881975445,
+   "tp": 3614.5072248186393,
+   "ts": 1798523723,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
