@@ -369,10 +369,10 @@
    "sl": 3623.576379394531,
    "tp": 3606.4710571289065,
    "ts": 1798501740,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.07,
+   "end_ts": 1798506000
   },
   {
    "id": "EURUSD|15m|reversal|SELL|1798502340",
