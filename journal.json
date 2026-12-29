@@ -1359,6 +1359,23 @@
    "r": null,
    "net": null,
    "end_ts": 1798555500
+  },
+  {
+   "id": "XAUUSD (Oltin)|1h|reversal|SELL|1798557053",
+   "sym": "XAUUSD (Oltin)",
+   "ticker": "GC=F",
+   "tf": "1h",
+   "strat": "reversal",
+   "side": "SELL",
+   "order": "MARKET",
+   "entry": 3587.0,
+   "sl": 3614.842853655134,
+   "tp": 3531.3142926897317,
+   "ts": 1798557053,
+   "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
