@@ -454,7 +454,7 @@
    "sl": 1.2824880489281245,
    "tp": 1.2718805645193374,
    "ts": 1798507178,
-   "status": "pending",
+   "status": "open",
    "r": null,
    "net": null,
    "end_ts": null
@@ -999,6 +999,23 @@
    "tp": 3651.771533203125,
    "ts": 1798532722,
    "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
+  },
+  {
+   "id": "GBPUSD|4h|reversal|SELL|1798534821",
+   "sym": "GBPUSD",
+   "ticker": "GBPUSD=X",
+   "tf": "4h",
+   "strat": "reversal",
+   "side": "SELL",
+   "order": "LIMIT",
+   "entry": 1.281207982982908,
+   "sl": 1.2826879007475718,
+   "tp": 1.2782481474535803,
+   "ts": 1798534821,
+   "status": "pending",
    "r": null,
    "net": null,
    "end_ts": null
