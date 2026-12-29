@@ -1682,6 +1682,23 @@
    "r": -1.0,
    "net": -1.59,
    "end_ts": 1798581600
+  },
+  {
+   "id": "GBPUSD|15m|impulse_zone|SELL|1798582280",
+   "sym": "GBPUSD",
+   "ticker": "GBPUSD=X",
+   "tf": "15m",
+   "strat": "impulse_zone",
+   "side": "SELL",
+   "order": "MARKET",
+   "entry": 1.274047613143921,
+   "sl": 1.2742111154964992,
+   "tp": 1.2735571060861859,
+   "ts": 1798582280,
+   "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
