@@ -1100,7 +1100,7 @@
    "sl": 3591.7843854631697,
    "tp": 3616.099363490514,
    "ts": 1798541123,
-   "status": "pending",
+   "status": "open",
    "r": null,
    "net": null,
    "end_ts": null
@@ -1134,7 +1134,7 @@
    "sl": 3596.2143903459823,
    "tp": 3610.764317103795,
    "ts": 1798543823,
-   "status": "pending",
+   "status": "open",
    "r": null,
    "net": null,
    "end_ts": null
