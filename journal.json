@@ -998,10 +998,10 @@
    "sl": 3622.2643798828126,
    "tp": 3651.771533203125,
    "ts": 1798532722,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.031,
+   "end_ts": 1798537500
   },
   {
    "id": "GBPUSD|4h|reversal|SELL|1798534821",
