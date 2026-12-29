@@ -913,10 +913,10 @@
    "sl": 1.0682006631578718,
    "tp": 1.0666206019265312,
    "ts": 1798532122,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.304,
+   "end_ts": 1798534800
   },
   {
    "id": "USDJPY|15m|reversal|BUY|1798532122",
@@ -981,10 +981,10 @@
    "sl": 1.0682006631578718,
    "tp": 1.0670769350869316,
    "ts": 1798532422,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.427,
+   "end_ts": 1798534800
   },
   {
    "id": "XAUUSD (Oltin)|15m|reversal|BUY|1798532722",
