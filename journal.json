@@ -475,6 +475,23 @@
    "r": null,
    "net": null,
    "end_ts": null
+  },
+  {
+   "id": "EURUSD|1h|reversal|BUY|1798510478",
+   "sym": "EURUSD",
+   "ticker": "EURUSD=X",
+   "tf": "1h",
+   "strat": "reversal",
+   "side": "BUY",
+   "order": "LIMIT",
+   "entry": 1.0672687590122223,
+   "sl": 1.0667445063591003,
+   "tp": 1.0683172643184662,
+   "ts": 1798510478,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
