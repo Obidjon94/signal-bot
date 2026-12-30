@@ -114,10 +114,10 @@
    "sl": 162.96363133021762,
    "tp": 162.42152927943644,
    "ts": 1798484639,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "win",
+   "r": 2.0,
+   "net": 1.934,
+   "end_ts": 1798603200
   },
   {
    "id": "GBPUSD|15m|impulse_zone|SELL|1798485539",
@@ -1168,10 +1168,10 @@
    "sl": 162.5336482456752,
    "tp": 163.09906747000562,
    "ts": 1798549253,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.085,
+   "end_ts": 1798603200
   },
   {
    "id": "USDJPY|15m|reversal|SELL|1798550153",
@@ -1270,10 +1270,10 @@
    "sl": 162.53439113071985,
    "tp": 163.0968388148717,
    "ts": 1798553153,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.085,
+   "end_ts": 1798603200
   },
   {
    "id": "EURUSD|15m|swing_return|SELL|1798553453",
@@ -1916,10 +1916,10 @@
    "sl": 1.2720387142857141,
    "tp": 1.2732072142857143,
    "ts": 1798600902,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "win",
+   "r": 2.0,
+   "net": 1.615,
+   "end_ts": 1798605900
   },
   {
    "id": "GBPUSD|15m|impulse_zone|SELL|1798603302",
@@ -1933,10 +1933,10 @@
    "sl": 1.2734264285714285,
    "tp": 1.2724407142857144,
    "ts": 1798603302,
-   "status": "pending",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.609,
+   "end_ts": 1798605900
   },
   {
    "id": "GBPUSD|1h|reversal|SELL|1798603302",
@@ -1984,10 +1984,10 @@
    "sl": 162.5486564285714,
    "tp": 162.71144392857147,
    "ts": 1798605427,
-   "status": "pending",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.221,
+   "end_ts": 1798606800
   },
   {
    "id": "EURUSD|15m|impulse_zone|SELL|1798606027",
