@@ -1882,10 +1882,10 @@
    "sl": 3558.964445142857,
    "tp": 3543.2220561428567,
    "ts": 1798597902,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.057,
+   "end_ts": 1798606800
   },
   {
    "id": "USDJPY|15m|reversal|BUY|1798600602",
@@ -2018,7 +2018,7 @@
    "sl": 1.2734325,
    "tp": 1.2724225,
    "ts": 1798606027,
-   "status": "pending",
+   "status": "open",
    "r": null,
    "net": null,
    "end_ts": null
