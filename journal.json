@@ -2630,10 +2630,10 @@
    "sl": 3512.6038981428574,
    "tp": 3525.4455226428568,
    "ts": 1798660993,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798661700
   }
  ],
  "last_report": 1798437988
