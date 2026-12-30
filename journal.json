@@ -2086,10 +2086,10 @@
    "sl": 3583.111275714286,
    "tp": 3550.5517328571427,
    "ts": 1798612326,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798622100
   },
   {
    "id": "EURUSD|1h|reversal|SELL|1798614127",
@@ -2154,7 +2154,7 @@
    "sl": 1.2707484285714286,
    "tp": 1.2722349285714292,
    "ts": 1798621327,
-   "status": "pending",
+   "status": "open",
    "r": null,
    "net": null,
    "end_ts": null
