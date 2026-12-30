@@ -2141,6 +2141,40 @@
    "r": null,
    "net": null,
    "end_ts": null
+  },
+  {
+   "id": "GBPUSD|15m|reversal|BUY|1798621327",
+   "sym": "GBPUSD",
+   "ticker": "GBPUSD=X",
+   "tf": "15m",
+   "strat": "reversal",
+   "side": "BUY",
+   "order": "LIMIT",
+   "entry": 1.2712439285714288,
+   "sl": 1.2707484285714286,
+   "tp": 1.2722349285714292,
+   "ts": 1798621327,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
+  },
+  {
+   "id": "USDJPY|15m|reversal|BUY|1798621327",
+   "sym": "USDJPY",
+   "ticker": "USDJPY=X",
+   "tf": "15m",
+   "strat": "reversal",
+   "side": "BUY",
+   "order": "MARKET",
+   "entry": 162.51526,
+   "sl": 162.40371485714286,
+   "tp": 162.73835028571432,
+   "ts": 1798621327,
+   "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
