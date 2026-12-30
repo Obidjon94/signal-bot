@@ -1886,6 +1886,23 @@
    "r": null,
    "net": null,
    "end_ts": null
+  },
+  {
+   "id": "USDJPY|15m|reversal|BUY|1798600602",
+   "sym": "USDJPY",
+   "ticker": "USDJPY=X",
+   "tf": "15m",
+   "strat": "reversal",
+   "side": "BUY",
+   "order": "MARKET",
+   "entry": 162.78758,
+   "sl": 162.70356614285714,
+   "tp": 162.9556077142857,
+   "ts": 1798600602,
+   "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
