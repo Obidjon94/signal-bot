@@ -1848,10 +1848,10 @@
    "sl": 1.2722494285714285,
    "tp": 1.273200428571429,
    "ts": 1798593402,
-   "status": "pending",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.473,
+   "end_ts": 1798594200
   },
   {
    "id": "USDJPY|15m|level_bounce|BUY|1798593402",
