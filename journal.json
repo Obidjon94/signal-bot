@@ -2634,6 +2634,23 @@
    "r": null,
    "net": null,
    "end_ts": 1798661700
+  },
+  {
+   "id": "USDJPY|15m|impulse_zone|BUY|1798663693",
+   "sym": "USDJPY",
+   "ticker": "USDJPY=X",
+   "tf": "15m",
+   "strat": "impulse_zone",
+   "side": "BUY",
+   "order": "LIMIT",
+   "entry": 162.30973,
+   "sl": 162.245542,
+   "tp": 162.502294,
+   "ts": 1798663693,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
