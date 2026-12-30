@@ -2736,6 +2736,40 @@
    "r": null,
    "net": null,
    "end_ts": null
+  },
+  {
+   "id": "GBPUSD|15m|reversal|BUY|1798671815",
+   "sym": "GBPUSD",
+   "ticker": "GBPUSD=X",
+   "tf": "15m",
+   "strat": "reversal",
+   "side": "BUY",
+   "order": "LIMIT",
+   "entry": 1.269935357142857,
+   "sl": 1.269647857142857,
+   "tp": 1.270510357142857,
+   "ts": 1798671815,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
+  },
+  {
+   "id": "XAUUSD (Oltin)|1h|reversal|BUY|1798671815",
+   "sym": "XAUUSD (Oltin)",
+   "ticker": "GC=F",
+   "tf": "1h",
+   "strat": "reversal",
+   "side": "BUY",
+   "order": "MARKET",
+   "entry": 3524.9761,
+   "sl": 3515.876291857143,
+   "tp": 3543.175716285714,
+   "ts": 1798671815,
+   "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
