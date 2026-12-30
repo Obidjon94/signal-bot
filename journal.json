@@ -216,10 +216,10 @@
    "sl": 162.53313533238003,
    "tp": 162.93772713797432,
    "ts": 1798489139,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.089,
+   "end_ts": 1798605000
   },
   {
    "id": "EURUSD|15m|reversal|SELL|1798491839",
@@ -1440,10 +1440,10 @@
    "sl": 162.55091966901506,
    "tp": 162.84214564732144,
    "ts": 1798560353,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.124,
+   "end_ts": 1798605000
   },
   {
    "id": "GBPUSD|4h|reversal|BUY|1798561853",
@@ -1865,10 +1865,10 @@
    "sl": 162.61192,
    "tp": 162.83383,
    "ts": 1798593402,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.162,
+   "end_ts": 1798605000
   },
   {
    "id": "XAUUSD (Oltin)|15m|reversal|SELL|1798597902",
@@ -1967,10 +1967,10 @@
    "sl": 162.5821892857143,
    "tp": 162.7683114285714,
    "ts": 1798605427,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.193,
+   "end_ts": 1798605900
   },
   {
    "id": "USDJPY|1h|reversal|BUY|1798605427",
@@ -1984,6 +1984,40 @@
    "sl": 162.5486564285714,
    "tp": 162.71144392857147,
    "ts": 1798605427,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
+  },
+  {
+   "id": "EURUSD|15m|impulse_zone|SELL|1798606027",
+   "sym": "EURUSD",
+   "ticker": "EURUSD=X",
+   "tf": "15m",
+   "strat": "impulse_zone",
+   "side": "SELL",
+   "order": "LIMIT",
+   "entry": 1.0628,
+   "sl": 1.0629592857142858,
+   "tp": 1.0623221428571425,
+   "ts": 1798606027,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
+  },
+  {
+   "id": "GBPUSD|15m|swing_return|SELL|1798606027",
+   "sym": "GBPUSD",
+   "ticker": "GBPUSD=X",
+   "tf": "15m",
+   "strat": "swing_return",
+   "side": "SELL",
+   "order": "LIMIT",
+   "entry": 1.27318,
+   "sl": 1.2734325,
+   "tp": 1.2724225,
+   "ts": 1798606027,
    "status": "pending",
    "r": null,
    "net": null,
