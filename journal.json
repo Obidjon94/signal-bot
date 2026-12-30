@@ -1372,10 +1372,10 @@
    "sl": 3614.842853655134,
    "tp": 3531.3142926897317,
    "ts": 1798557053,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "win",
+   "r": 2.0,
+   "net": 1.989,
+   "end_ts": 1798632000
   },
   {
    "id": "GBPUSD|1h|level_bounce|SELL|1798559153",
@@ -2194,23 +2194,6 @@
    "end_ts": null
   },
   {
-   "id": "USDJPY|15m|reversal|BUY|1798628559",
-   "sym": "USDJPY",
-   "ticker": "USDJPY=X",
-   "tf": "15m",
-   "strat": "reversal",
-   "side": "BUY",
-   "order": "MARKET",
-   "entry": 162.48226,
-   "sl": 162.40118057142857,
-   "tp": 162.64441885714285,
-   "ts": 1798628559,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
-  },
-  {
    "id": "XAUUSD (Oltin)|1h|reversal|BUY|1798628559",
    "sym": "XAUUSD (Oltin)",
    "ticker": "GC=F",
@@ -2221,6 +2204,23 @@
    "entry": 3537.9632325000002,
    "sl": 3531.0652330000003,
    "tp": 3551.7592315,
+   "ts": 1798628559,
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.043,
+   "end_ts": 1798632000
+  },
+  {
+   "id": "USDJPY|15m|reversal|BUY|1798628559",
+   "sym": "USDJPY",
+   "ticker": "USDJPY=X",
+   "tf": "15m",
+   "strat": "reversal",
+   "side": "BUY",
+   "order": "MARKET",
+   "entry": 162.48226,
+   "sl": 162.40118057142857,
+   "tp": 162.64441885714285,
    "ts": 1798628559,
    "status": "open",
    "r": null,
