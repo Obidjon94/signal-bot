@@ -2018,10 +2018,10 @@
    "sl": 1.2734325,
    "tp": 1.2724225,
    "ts": 1798606027,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "win",
+   "r": 3.0,
+   "net": 2.406,
+   "end_ts": 1798613100
   },
   {
    "id": "GBPUSD|15m|reversal|BUY|1798610527",
@@ -2087,6 +2087,23 @@
    "tp": 3550.5517328571427,
    "ts": 1798612326,
    "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
+  },
+  {
+   "id": "EURUSD|1h|reversal|SELL|1798614127",
+   "sym": "EURUSD",
+   "ticker": "EURUSD=X",
+   "tf": "1h",
+   "strat": "reversal",
+   "side": "SELL",
+   "order": "MARKET",
+   "entry": 1.0622,
+   "sl": 1.0631287142857144,
+   "tp": 1.0603425714285712,
+   "ts": 1798614127,
+   "status": "open",
    "r": null,
    "net": null,
    "end_ts": null
