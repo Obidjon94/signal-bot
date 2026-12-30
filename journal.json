@@ -2001,10 +2001,10 @@
    "sl": 1.0629592857142858,
    "tp": 1.0623221428571425,
    "ts": 1798606027,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.753,
+   "end_ts": 1798611300
   },
   {
    "id": "GBPUSD|15m|swing_return|SELL|1798606027",
@@ -2070,6 +2070,23 @@
    "tp": 3591.2938280000003,
    "ts": 1798611427,
    "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
+  },
+  {
+   "id": "XAUUSD (Oltin)|15m|impulse_zone|SELL|1798612326",
+   "sym": "XAUUSD (Oltin)",
+   "ticker": "GC=F",
+   "tf": "15m",
+   "strat": "impulse_zone",
+   "side": "SELL",
+   "order": "LIMIT",
+   "entry": 3574.97139,
+   "sl": 3583.111275714286,
+   "tp": 3550.5517328571427,
+   "ts": 1798612326,
+   "status": "pending",
    "r": null,
    "net": null,
    "end_ts": null
