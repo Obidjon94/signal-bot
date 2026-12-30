@@ -1950,10 +1950,10 @@
    "sl": 1.2739934285714285,
    "tp": 1.2698731428571433,
    "ts": 1798603302,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "win",
+   "r": 2.0,
+   "net": 1.891,
+   "end_ts": 1798635600
   },
   {
    "id": "USDJPY|15m|level_bounce|BUY|1798605427",
@@ -2103,10 +2103,10 @@
    "sl": 1.0631287142857144,
    "tp": 1.0603425714285712,
    "ts": 1798614127,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "win",
+   "r": 2.0,
+   "net": 1.871,
+   "end_ts": 1798635600
   },
   {
    "id": "XAUUSD (Oltin)|15m|reversal|SELL|1798615028",
@@ -2341,10 +2341,10 @@
    "sl": 3539.8320897857143,
    "tp": 3512.2632506428567,
    "ts": 1798638459,
-   "status": "pending",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.044,
+   "end_ts": 1798639200
   }
  ],
  "last_report": 1798437988
