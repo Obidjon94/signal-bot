@@ -2651,6 +2651,40 @@
    "r": null,
    "net": null,
    "end_ts": null
+  },
+  {
+   "id": "USDJPY|15m|reversal|SELL|1798667293",
+   "sym": "USDJPY",
+   "ticker": "USDJPY=X",
+   "tf": "15m",
+   "strat": "reversal",
+   "side": "SELL",
+   "order": "LIMIT",
+   "entry": 162.43518964285715,
+   "sl": 162.47796014285714,
+   "tp": 162.34964864285718,
+   "ts": 1798667293,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
+  },
+  {
+   "id": "XAUUSD (Oltin)|15m|impulse_zone|SELL|1798667293",
+   "sym": "XAUUSD (Oltin)",
+   "ticker": "GC=F",
+   "tf": "15m",
+   "strat": "impulse_zone",
+   "side": "SELL",
+   "order": "LIMIT",
+   "entry": 3527.59819,
+   "sl": 3530.822797857143,
+   "tp": 3517.9243664285714,
+   "ts": 1798667293,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
