@@ -2392,10 +2392,10 @@
    "sl": 1.271272142857143,
    "tp": 1.2743857142857142,
    "ts": 1798642059,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.145,
+   "end_ts": 1798647300
   },
   {
    "id": "GBPUSD|15m|swing_return|SELL|1798644759",
@@ -2426,7 +2426,7 @@
    "sl": 3519.7952568571427,
    "tp": 3536.4895548571426,
    "ts": 1798647193,
-   "status": "pending",
+   "status": "open",
    "r": null,
    "net": null,
    "end_ts": null
