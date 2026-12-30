@@ -2256,7 +2256,7 @@
    "sl": 1.0615201428571428,
    "tp": 1.0592795714285712,
    "ts": 1798631259,
-   "status": "pending",
+   "status": "open",
    "r": null,
    "net": null,
    "end_ts": null
@@ -2328,6 +2328,23 @@
    "r": -1.0,
    "net": -1.427,
    "end_ts": 1798635600
+  },
+  {
+   "id": "XAUUSD (Oltin)|15m|impulse_zone|SELL|1798638459",
+   "sym": "XAUUSD (Oltin)",
+   "ticker": "GC=F",
+   "tf": "15m",
+   "strat": "impulse_zone",
+   "side": "SELL",
+   "order": "LIMIT",
+   "entry": 3532.93988,
+   "sl": 3539.8320897857143,
+   "tp": 3512.2632506428567,
+   "ts": 1798638459,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
