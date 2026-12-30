@@ -2137,10 +2137,10 @@
    "sl": 3573.795650285714,
    "tp": 3550.115449428572,
    "ts": 1798617728,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "win",
+   "r": 2.0,
+   "net": 1.962,
+   "end_ts": 1798621200
   },
   {
    "id": "GBPUSD|15m|reversal|BUY|1798621327",
@@ -2154,10 +2154,10 @@
    "sl": 1.2707484285714286,
    "tp": 1.2722349285714292,
    "ts": 1798621327,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.303,
+   "end_ts": 1798623900
   },
   {
    "id": "USDJPY|15m|reversal|BUY|1798621327",
