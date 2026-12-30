@@ -1797,10 +1797,10 @@
    "sl": 162.71161771428572,
    "tp": 162.88418457142853,
    "ts": 1798589801,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.209,
+   "end_ts": 1798591500
   },
   {
    "id": "EURUSD|15m|swing_return|SELL|1798590702",
@@ -1831,7 +1831,7 @@
    "sl": 1.0635175000000001,
    "tp": 1.0618874999999997,
    "ts": 1798591601,
-   "status": "pending",
+   "status": "open",
    "r": null,
    "net": null,
    "end_ts": null
