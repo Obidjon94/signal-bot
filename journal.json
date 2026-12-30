@@ -2222,10 +2222,10 @@
    "sl": 162.40118057142857,
    "tp": 162.64441885714285,
    "ts": 1798628559,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.148,
+   "end_ts": 1798641000
   },
   {
    "id": "GBPUSD|15m|reversal|BUY|1798629459",
@@ -2256,10 +2256,10 @@
    "sl": 1.0615201428571428,
    "tp": 1.0592795714285712,
    "ts": 1798631259,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.214,
+   "end_ts": 1798641000
   },
   {
    "id": "XAUUSD (Oltin)|15m|reversal|SELL|1798632159",
@@ -2358,7 +2358,41 @@
    "sl": 162.35289785714286,
    "tp": 162.44973035714284,
    "ts": 1798641159,
-   "status": "pending",
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.372,
+   "end_ts": 1798641900
+  },
+  {
+   "id": "EURUSD|15m|reversal|BUY|1798642059",
+   "sym": "EURUSD",
+   "ticker": "EURUSD=X",
+   "tf": "15m",
+   "strat": "reversal",
+   "side": "BUY",
+   "order": "MARKET",
+   "entry": 1.06185,
+   "sl": 1.0606458571428572,
+   "tp": 1.0642582857142855,
+   "ts": 1798642059,
+   "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
+  },
+  {
+   "id": "GBPUSD|15m|reversal|BUY|1798642059",
+   "sym": "GBPUSD",
+   "ticker": "GBPUSD=X",
+   "tf": "15m",
+   "strat": "reversal",
+   "side": "BUY",
+   "order": "MARKET",
+   "entry": 1.27231,
+   "sl": 1.271272142857143,
+   "tp": 1.2743857142857142,
+   "ts": 1798642059,
+   "status": "open",
    "r": null,
    "net": null,
    "end_ts": null
