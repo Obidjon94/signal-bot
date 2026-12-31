@@ -3905,10 +3905,10 @@
    "sl": 3595.197143,
    "tp": 3578.7639814999998,
    "ts": 1798742101,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798742700
   }
  ],
  "last_report": 1798437988
