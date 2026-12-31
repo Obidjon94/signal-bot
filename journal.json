@@ -3259,10 +3259,10 @@
    "sl": 162.37700971428572,
    "tp": 162.58260057142854,
    "ts": 1798700649,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "win",
+   "r": 2.0,
+   "net": 1.825,
+   "end_ts": 1798722000
   },
   {
    "id": "USDJPY|15m|impulse_zone|BUY|1798703349",
@@ -3412,10 +3412,10 @@
    "sl": 1.274016642857143,
    "tp": 1.2699100714285716,
    "ts": 1798710574,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798722000
   },
   {
    "id": "EURUSD|4h|impulse_zone|SELL|1798711474",
@@ -3548,7 +3548,7 @@
    "sl": 3547.3398517142855,
    "tp": 3561.7404787142855,
    "ts": 1798718674,
-   "status": "pending",
+   "status": "open",
    "r": null,
    "net": null,
    "end_ts": null
