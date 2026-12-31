@@ -3701,10 +3701,10 @@
    "sl": 1.0553288571428572,
    "tp": 1.0581758571428574,
    "ts": 1798728901,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798729200
   },
   {
    "id": "XAUUSD (Oltin)|15m|reversal|SELL|1798730101",
@@ -3722,6 +3722,23 @@
    "r": null,
    "net": null,
    "end_ts": 1798731900
+  },
+  {
+   "id": "XAUUSD (Oltin)|1h|level_bounce|SELL|1798732801",
+   "sym": "XAUUSD (Oltin)",
+   "ticker": "GC=F",
+   "tf": "1h",
+   "strat": "level_bounce",
+   "side": "SELL",
+   "order": "MARKET",
+   "entry": 3571.26742,
+   "sl": 3608.967779285714,
+   "tp": 3495.866701428572,
+   "ts": 1798732801,
+   "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
