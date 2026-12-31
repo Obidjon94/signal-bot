@@ -2483,23 +2483,6 @@
    "end_ts": 1798678800
   },
   {
-   "id": "GBPUSD|1h|reversal|SELL|1798650192",
-   "sym": "GBPUSD",
-   "ticker": "GBPUSD=X",
-   "tf": "1h",
-   "strat": "reversal",
-   "side": "SELL",
-   "order": "MARKET",
-   "entry": 1.27055,
-   "sl": 1.2742302857142858,
-   "tp": 1.2631894285714287,
-   "ts": 1798650192,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
-  },
-  {
    "id": "USDJPY|1h|reversal|BUY|1798650192",
    "sym": "USDJPY",
    "ticker": "USDJPY=X",
@@ -2510,6 +2493,23 @@
    "entry": 162.43282,
    "sl": 162.19410357142857,
    "tp": 162.91025285714284,
+   "ts": 1798650192,
+   "status": "win",
+   "r": 2.0,
+   "net": 1.95,
+   "end_ts": 1798740000
+  },
+  {
+   "id": "GBPUSD|1h|reversal|SELL|1798650192",
+   "sym": "GBPUSD",
+   "ticker": "GBPUSD=X",
+   "tf": "1h",
+   "strat": "reversal",
+   "side": "SELL",
+   "order": "MARKET",
+   "entry": 1.27055,
+   "sl": 1.2742302857142858,
+   "tp": 1.2631894285714287,
    "ts": 1798650192,
    "status": "open",
    "r": null,
@@ -3909,6 +3909,23 @@
    "r": null,
    "net": null,
    "end_ts": 1798742700
+  },
+  {
+   "id": "XAUUSD (Oltin)|1h|reversal|SELL|1798743601",
+   "sym": "XAUUSD (Oltin)",
+   "ticker": "GC=F",
+   "tf": "1h",
+   "strat": "reversal",
+   "side": "SELL",
+   "order": "LIMIT",
+   "entry": 3585.8335460714284,
+   "sl": 3596.7514935714285,
+   "tp": 3563.997651071428,
+   "ts": 1798743601,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
