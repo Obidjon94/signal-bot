@@ -3718,10 +3718,10 @@
    "sl": 3592.850653428571,
    "tp": 3575.272882428571,
    "ts": 1798730101,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798731900
   }
  ],
  "last_report": 1798437988
