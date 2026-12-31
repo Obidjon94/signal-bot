@@ -3480,7 +3480,7 @@
    "sl": 162.45555542857142,
    "tp": 162.61333371428577,
    "ts": 1798714174,
-   "status": "pending",
+   "status": "open",
    "r": null,
    "net": null,
    "end_ts": null
@@ -3514,7 +3514,7 @@
    "sl": 3566.500350214286,
    "tp": 3545.7960693571417,
    "ts": 1798715973,
-   "status": "pending",
+   "status": "open",
    "r": null,
    "net": null,
    "end_ts": null
