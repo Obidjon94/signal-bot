@@ -3599,10 +3599,10 @@
    "sl": 3575.0809965714284,
    "tp": 3544.3226902857145,
    "ts": 1798724974,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.039,
+   "end_ts": 1798725600
   },
   {
    "id": "EURUSD|15m|impulse_zone|SELL|1798725874",
@@ -3667,6 +3667,23 @@
    "sl": 3545.3474648571428,
    "tp": 3631.608160285714,
    "ts": 1798725874,
+   "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
+  },
+  {
+   "id": "EURUSD|15m|reversal|BUY|1798726774",
+   "sym": "EURUSD",
+   "ticker": "EURUSD=X",
+   "tf": "15m",
+   "strat": "reversal",
+   "side": "BUY",
+   "order": "MARKET",
+   "entry": 1.05779,
+   "sl": 1.057005857142857,
+   "tp": 1.0593582857142858,
+   "ts": 1798726774,
    "status": "open",
    "r": null,
    "net": null,
