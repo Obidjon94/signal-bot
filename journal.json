@@ -3843,6 +3843,23 @@
    "end_ts": null
   },
   {
+   "id": "USDJPY|15m|swing_return|BUY|1798740001",
+   "sym": "USDJPY",
+   "ticker": "USDJPY=X",
+   "tf": "15m",
+   "strat": "swing_return",
+   "side": "BUY",
+   "order": "LIMIT",
+   "entry": 162.79755,
+   "sl": 162.7110407857143,
+   "tp": 163.05707764285714,
+   "ts": 1798740001,
+   "status": "cancelled",
+   "r": null,
+   "net": null,
+   "end_ts": 1798751700
+  },
+  {
    "id": "GBPUSD|1h|reversal|BUY|1798740001",
    "sym": "GBPUSD",
    "ticker": "GBPUSD=X",
@@ -3855,23 +3872,6 @@
    "tp": 1.2698051428571424,
    "ts": 1798740001,
    "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
-  },
-  {
-   "id": "USDJPY|15m|swing_return|BUY|1798740001",
-   "sym": "USDJPY",
-   "ticker": "USDJPY=X",
-   "tf": "15m",
-   "strat": "swing_return",
-   "side": "BUY",
-   "order": "LIMIT",
-   "entry": 162.79755,
-   "sl": 162.7110407857143,
-   "tp": 163.05707764285714,
-   "ts": 1798740001,
-   "status": "pending",
    "r": null,
    "net": null,
    "end_ts": null
