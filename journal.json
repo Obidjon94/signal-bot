@@ -3446,10 +3446,10 @@
    "sl": 162.45043142857142,
    "tp": 162.77853714285715,
    "ts": 1798711474,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "win",
+   "r": 2.0,
+   "net": 1.89,
+   "end_ts": 1798727400
   },
   {
    "id": "GBPUSD|15m|reversal|BUY|1798714174",
@@ -3616,10 +3616,10 @@
    "sl": 1.0589762857142857,
    "tp": 1.0569911428571432,
    "ts": 1798725874,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798727400
   },
   {
    "id": "GBPUSD|15m|impulse_zone|SELL|1798725874",
@@ -3633,10 +3633,10 @@
    "sl": 1.2719545,
    "tp": 1.2697764999999994,
    "ts": 1798725874,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798726500
   },
   {
    "id": "USDJPY|4h|reversal|SELL|1798725874",
@@ -3684,10 +3684,10 @@
    "sl": 1.057005857142857,
    "tp": 1.0593582857142858,
    "ts": 1798726774,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.153,
+   "end_ts": 1798727400
   }
  ],
  "last_report": 1798437988
