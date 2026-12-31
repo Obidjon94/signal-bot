@@ -3565,10 +3565,10 @@
    "sl": 1.0590528571428572,
    "tp": 1.0555642857142855,
    "ts": 1798723174,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "win",
+   "r": 2.0,
+   "net": 1.897,
+   "end_ts": 1798734600
   },
   {
    "id": "GBPUSD|15m|reversal|SELL|1798723174",
