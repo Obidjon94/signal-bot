@@ -3926,6 +3926,23 @@
    "r": null,
    "net": null,
    "end_ts": null
+  },
+  {
+   "id": "EURUSD|4h|reversal|SELL|1798747500",
+   "sym": "EURUSD",
+   "ticker": "EURUSD=X",
+   "tf": "4h",
+   "strat": "reversal",
+   "side": "SELL",
+   "order": "MARKET",
+   "entry": 1.05437,
+   "sl": 1.0616344285714285,
+   "tp": 1.039841142857143,
+   "ts": 1798747500,
+   "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
