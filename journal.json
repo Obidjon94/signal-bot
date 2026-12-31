@@ -2766,10 +2766,10 @@
    "sl": 1.269647857142857,
    "tp": 1.270510357142857,
    "ts": 1798671815,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.522,
+   "end_ts": 1798678800
   },
   {
    "id": "USDJPY|15m|reversal|BUY|1798674516",
@@ -2872,6 +2872,23 @@
    "r": -1.0,
    "net": -1.034,
    "end_ts": 1798678800
+  },
+  {
+   "id": "XAUUSD (Oltin)|15m|reversal|SELL|1798679915",
+   "sym": "XAUUSD (Oltin)",
+   "ticker": "GC=F",
+   "tf": "15m",
+   "strat": "reversal",
+   "side": "SELL",
+   "order": "MARKET",
+   "entry": 3519.00955,
+   "sl": 3527.182706285714,
+   "tp": 3502.6632374285723,
+   "ts": 1798679915,
+   "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
