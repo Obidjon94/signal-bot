@@ -2987,10 +2987,10 @@
    "sl": 162.21770685714284,
    "tp": 162.65067628571433,
    "ts": 1798682616,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "win",
+   "r": 2.0,
+   "net": 1.917,
+   "end_ts": 1798723800
   },
   {
    "id": "EURUSD|15m|impulse_zone|SELL|1798685316",
