@@ -3752,10 +3752,10 @@
    "sl": 1.271375642857143,
    "tp": 1.266393071428571,
    "ts": 1798733101,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798744500
   },
   {
    "id": "USDJPY|4h|reversal|BUY|1798733101",
