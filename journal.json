@@ -3463,10 +3463,10 @@
    "sl": 1.27091,
    "tp": 1.2740299999999998,
    "ts": 1798714174,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.144,
+   "end_ts": 1798715700
   },
   {
    "id": "USDJPY|15m|impulse_zone|BUY|1798714174",
@@ -3497,6 +3497,23 @@
    "sl": 1.2731139999999999,
    "tp": 1.2708670000000002,
    "ts": 1798715074,
+   "status": "cancelled",
+   "r": null,
+   "net": null,
+   "end_ts": 1798715700
+  },
+  {
+   "id": "XAUUSD (Oltin)|15m|impulse_zone|SELL|1798715973",
+   "sym": "XAUUSD (Oltin)",
+   "ticker": "GC=F",
+   "tf": "15m",
+   "strat": "impulse_zone",
+   "side": "SELL",
+   "order": "LIMIT",
+   "entry": 3561.32428,
+   "sl": 3566.500350214286,
+   "tp": 3545.7960693571417,
+   "ts": 1798715973,
    "status": "pending",
    "r": null,
    "net": null,
