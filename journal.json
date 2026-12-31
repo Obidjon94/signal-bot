@@ -4024,10 +4024,10 @@
    "sl": 1.2674578571428572,
    "tp": 1.2663864285714286,
    "ts": 1798753826,
-   "status": "pending",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.56,
+   "end_ts": 1798754400
   }
  ],
  "last_report": 1798437988
