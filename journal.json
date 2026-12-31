@@ -2613,10 +2613,10 @@
    "sl": 1.0611378571428571,
    "tp": 1.0579642857142855,
    "ts": 1798660093,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "win",
+   "r": 2.0,
+   "net": 1.887,
+   "end_ts": 1798702200
   },
   {
    "id": "XAUUSD (Oltin)|15m|reversal|BUY|1798660993",
@@ -3208,10 +3208,10 @@
    "sl": 3580.1604744285714,
    "tp": 3560.9367129285706,
    "ts": 1798696149,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798702200
   },
   {
    "id": "XAUUSD (Oltin)|15m|swing_return|SELL|1798699749",
@@ -3225,10 +3225,10 @@
    "sl": 3579.069511785714,
    "tp": 3560.3759046428586,
    "ts": 1798699749,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798702200
   },
   {
    "id": "GBPUSD|1h|reversal|BUY|1798700649",
@@ -3260,6 +3260,23 @@
    "tp": 162.58260057142854,
    "ts": 1798700649,
    "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
+  },
+  {
+   "id": "USDJPY|15m|impulse_zone|BUY|1798703349",
+   "sym": "USDJPY",
+   "ticker": "USDJPY=X",
+   "tf": "15m",
+   "strat": "impulse_zone",
+   "side": "BUY",
+   "order": "LIMIT",
+   "entry": 162.41801,
+   "sl": 162.39698292857145,
+   "tp": 162.4810912142857,
+   "ts": 1798703349,
+   "status": "pending",
    "r": null,
    "net": null,
    "end_ts": null
