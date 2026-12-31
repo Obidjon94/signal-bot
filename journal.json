@@ -2647,10 +2647,10 @@
    "sl": 162.245542,
    "tp": 162.502294,
    "ts": 1798663693,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798675200
   },
   {
    "id": "XAUUSD (Oltin)|15m|impulse_zone|SELL|1798667293",
@@ -2732,10 +2732,10 @@
    "sl": 3518.720942857143,
    "tp": 3574.966164285713,
    "ts": 1798669115,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.016,
+   "end_ts": 1798674300
   },
   {
    "id": "GBPUSD|15m|reversal|BUY|1798671815",
