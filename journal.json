@@ -2953,7 +2953,7 @@
    "sl": 3546.7548984285713,
    "tp": 3507.800464714286,
    "ts": 1798682616,
-   "status": "pending",
+   "status": "open",
    "r": null,
    "net": null,
    "end_ts": null
@@ -2970,7 +2970,7 @@
    "sl": 3546.7548984285713,
    "tp": 3507.800464714286,
    "ts": 1798682616,
-   "status": "pending",
+   "status": "open",
    "r": null,
    "net": null,
    "end_ts": null
