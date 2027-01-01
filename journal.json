@@ -3809,23 +3809,6 @@
    "end_ts": null
   },
   {
-   "id": "EURUSD|15m|reversal|SELL|1798735801",
-   "sym": "EURUSD",
-   "ticker": "EURUSD=X",
-   "tf": "15m",
-   "strat": "reversal",
-   "side": "SELL",
-   "order": "MARKET",
-   "entry": 1.05534,
-   "sl": 1.0580454285714287,
-   "tp": 1.0499291428571425,
-   "ts": 1798735801,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
-  },
-  {
    "id": "GBPUSD|15m|reversal|SELL|1798735801",
    "sym": "GBPUSD",
    "ticker": "GBPUSD=X",
@@ -3836,6 +3819,23 @@
    "entry": 1.26819,
    "sl": 1.2705375714285714,
    "tp": 1.263494857142857,
+   "ts": 1798735801,
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.064,
+   "end_ts": 1798839000
+  },
+  {
+   "id": "EURUSD|15m|reversal|SELL|1798735801",
+   "sym": "EURUSD",
+   "ticker": "EURUSD=X",
+   "tf": "15m",
+   "strat": "reversal",
+   "side": "SELL",
+   "order": "MARKET",
+   "entry": 1.05534,
+   "sl": 1.0580454285714287,
+   "tp": 1.0499291428571425,
    "ts": 1798735801,
    "status": "open",
    "r": null,
@@ -4194,10 +4194,10 @@
    "sl": 162.77055785714285,
    "tp": 163.30123428571432,
    "ts": 1798785043,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.068,
+   "end_ts": 1798839000
   },
   {
    "id": "EURUSD|15m|level_bounce|SELL|1798785343",
@@ -4415,10 +4415,10 @@
    "sl": 1.2698478571428573,
    "tp": 1.2622342857142852,
    "ts": 1798820192,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.059,
+   "end_ts": 1798839000
   },
   {
    "id": "EURUSD|15m|swing_return|SELL|1798821092",
@@ -4500,7 +4500,7 @@
    "sl": 3578.0159505,
    "tp": 3571.1479885,
    "ts": 1798831929,
-   "status": "pending",
+   "status": "open",
    "r": null,
    "net": null,
    "end_ts": null
