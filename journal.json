@@ -4347,10 +4347,10 @@
    "sl": 3575.010681714286,
    "tp": 3578.4240765714276,
    "ts": 1798812091,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.264,
+   "end_ts": 1798826400
   },
   {
    "id": "EURUSD|1h|reversal|BUY|1798815691",
@@ -4483,10 +4483,10 @@
    "sl": 3575.6924734285712,
    "tp": 3576.466463142858,
    "ts": 1798826492,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "win",
+   "r": 2.0,
+   "net": 0.837,
+   "end_ts": 1798827300
   }
  ],
  "last_report": 1798437988
