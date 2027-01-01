@@ -4330,10 +4330,10 @@
    "sl": 163.05974985714286,
    "tp": 162.94362135714283,
    "ts": 1798809368,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798812000
   },
   {
    "id": "XAUUSD (Oltin)|15m|reversal|BUY|1798812091",
