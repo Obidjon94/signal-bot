@@ -4364,7 +4364,7 @@
    "sl": 1.053227,
    "tp": 1.0544135,
    "ts": 1798815691,
-   "status": "pending",
+   "status": "open",
    "r": null,
    "net": null,
    "end_ts": null
@@ -4381,7 +4381,7 @@
    "sl": 1.2657044285714285,
    "tp": 1.2683879285714286,
    "ts": 1798815691,
-   "status": "pending",
+   "status": "open",
    "r": null,
    "net": null,
    "end_ts": null
