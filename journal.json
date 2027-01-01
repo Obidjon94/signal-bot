@@ -4313,10 +4313,10 @@
    "sl": 3578.1866584285713,
    "tp": 3576.999229928572,
    "ts": 1798807568,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798808400
   }
  ],
  "last_report": 1798437988
