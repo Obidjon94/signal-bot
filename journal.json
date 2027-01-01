@@ -4092,10 +4092,10 @@
    "sl": 163.0876682857143,
    "tp": 162.8727512857143,
    "ts": 1798768226,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.168,
+   "end_ts": 1798780500
   },
   {
    "id": "GBPUSD|15m|level_bounce|SELL|1798768826",
