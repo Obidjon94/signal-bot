@@ -4283,6 +4283,23 @@
    "r": null,
    "net": null,
    "end_ts": null
+  },
+  {
+   "id": "EURUSD|15m|reversal|SELL|1798806668",
+   "sym": "EURUSD",
+   "ticker": "EURUSD=X",
+   "tf": "15m",
+   "strat": "reversal",
+   "side": "SELL",
+   "order": "MARKET",
+   "entry": 1.05401,
+   "sl": 1.054378,
+   "tp": 1.0532739999999996,
+   "ts": 1798806668,
+   "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
