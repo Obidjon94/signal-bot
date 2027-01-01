@@ -4126,10 +4126,10 @@
    "sl": 1.053251,
    "tp": 1.0541855,
    "ts": 1798775443,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798776000
   },
   {
    "id": "GBPUSD|15m|level_bounce|SELL|1798776042",
