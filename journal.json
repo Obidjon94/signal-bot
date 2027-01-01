@@ -2511,10 +2511,10 @@
    "sl": 1.2742302857142858,
    "tp": 1.2631894285714287,
    "ts": 1798650192,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.041,
+   "end_ts": 1798837200
   },
   {
    "id": "EURUSD|15m|reversal|BUY|1798656493",
@@ -2715,10 +2715,10 @@
    "sl": 1.2740666428571428,
    "tp": 1.263800071428572,
    "ts": 1798668216,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.058,
+   "end_ts": 1798837200
   },
   {
    "id": "XAUUSD (Oltin)|15m|reversal|BUY|1798669115",
@@ -3871,10 +3871,10 @@
    "sl": 1.2657431428571428,
    "tp": 1.2698051428571424,
    "ts": 1798740001,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "win",
+   "r": 2.0,
+   "net": 1.889,
+   "end_ts": 1798837200
   },
   {
    "id": "XAUUSD (Oltin)|15m|reversal|BUY|1798741201",
@@ -4160,10 +4160,10 @@
    "sl": 1.0531342857142856,
    "tp": 1.0552942857142857,
    "ts": 1798783243,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.167,
+   "end_ts": 1798837200
   },
   {
    "id": "XAUUSD (Oltin)|15m|level_bounce|SELL|1798785043",
@@ -4364,10 +4364,10 @@
    "sl": 1.053227,
    "tp": 1.0544135,
    "ts": 1798815691,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.303,
+   "end_ts": 1798837200
   },
   {
    "id": "GBPUSD|1h|reversal|BUY|1798815691",
@@ -4381,10 +4381,10 @@
    "sl": 1.2657044285714285,
    "tp": 1.2683879285714286,
    "ts": 1798815691,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "win",
+   "r": 2.0,
+   "net": 1.832,
+   "end_ts": 1798837200
   },
   {
    "id": "USDJPY|15m|reversal|BUY|1798816591",
@@ -4555,6 +4555,40 @@
    "r": -1.0,
    "net": -1.476,
    "end_ts": 1798839000
+  },
+  {
+   "id": "GBPUSD|4h|swing_return|SELL|1798840929",
+   "sym": "GBPUSD",
+   "ticker": "GBPUSD=X",
+   "tf": "4h",
+   "strat": "swing_return",
+   "side": "SELL",
+   "order": "LIMIT",
+   "entry": 1.27716,
+   "sl": 1.280918357142857,
+   "tp": 1.265884928571429,
+   "ts": 1798840929,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
+  },
+  {
+   "id": "GBPUSD|4h|impulse_zone|SELL|1798840929",
+   "sym": "GBPUSD",
+   "ticker": "GBPUSD=X",
+   "tf": "4h",
+   "strat": "impulse_zone",
+   "side": "SELL",
+   "order": "LIMIT",
+   "entry": 1.27764,
+   "sl": 1.280258357142857,
+   "tp": 1.2697849285714295,
+   "ts": 1798840929,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
