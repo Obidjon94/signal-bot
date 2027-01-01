@@ -4164,6 +4164,40 @@
    "r": null,
    "net": null,
    "end_ts": null
+  },
+  {
+   "id": "USDJPY|15m|level_bounce|BUY|1798785043",
+   "sym": "USDJPY",
+   "ticker": "USDJPY=X",
+   "tf": "15m",
+   "strat": "level_bounce",
+   "side": "BUY",
+   "order": "MARKET",
+   "entry": 162.94745,
+   "sl": 162.77055785714285,
+   "tp": 163.30123428571432,
+   "ts": 1798785043,
+   "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
+  },
+  {
+   "id": "XAUUSD (Oltin)|15m|level_bounce|SELL|1798785043",
+   "sym": "XAUUSD (Oltin)",
+   "ticker": "GC=F",
+   "tf": "15m",
+   "strat": "level_bounce",
+   "side": "SELL",
+   "order": "MARKET",
+   "entry": 3575.97866,
+   "sl": 3576.538173571429,
+   "tp": 3574.8596328571425,
+   "ts": 1798785043,
+   "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
