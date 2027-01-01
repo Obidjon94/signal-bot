@@ -4198,6 +4198,23 @@
    "r": null,
    "net": null,
    "end_ts": null
+  },
+  {
+   "id": "EURUSD|15m|level_bounce|SELL|1798785343",
+   "sym": "EURUSD",
+   "ticker": "EURUSD=X",
+   "tf": "15m",
+   "strat": "level_bounce",
+   "side": "SELL",
+   "order": "MARKET",
+   "entry": 1.05418,
+   "sl": 1.0550282857142856,
+   "tp": 1.0524834285714284,
+   "ts": 1798785343,
+   "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
