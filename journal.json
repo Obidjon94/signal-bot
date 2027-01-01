@@ -4249,6 +4249,23 @@
    "r": -1.0,
    "net": -3.201,
    "end_ts": 1798792200
+  },
+  {
+   "id": "XAUUSD (Oltin)|15m|level_bounce|SELL|1798803068",
+   "sym": "XAUUSD (Oltin)",
+   "ticker": "GC=F",
+   "tf": "15m",
+   "strat": "level_bounce",
+   "side": "SELL",
+   "order": "MARKET",
+   "entry": 3575.9747,
+   "sl": 3576.6526607142855,
+   "tp": 3574.6187785714296,
+   "ts": 1798803068,
+   "status": "open",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
