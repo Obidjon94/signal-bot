@@ -4619,10 +4619,10 @@
    "sl": 162.43751471428573,
    "tp": 162.8345752142857,
    "ts": 1798843629,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798845300
   },
   {
    "id": "EURUSD|4h|impulse_zone|SELL|1798844529",
