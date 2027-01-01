@@ -4109,10 +4109,10 @@
    "sl": 1.268623095238095,
    "tp": 1.2645938095238098,
    "ts": 1798768826,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.112,
+   "end_ts": 1798819200
   },
   {
    "id": "EURUSD|15m|reversal|BUY|1798775443",
@@ -4398,6 +4398,23 @@
    "sl": 162.92985257142857,
    "tp": 163.14431485714286,
    "ts": 1798816591,
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.168,
+   "end_ts": 1798819200
+  },
+  {
+   "id": "GBPUSD|15m|level_bounce|SELL|1798820192",
+   "sym": "GBPUSD",
+   "ticker": "GBPUSD=X",
+   "tf": "15m",
+   "strat": "level_bounce",
+   "side": "SELL",
+   "order": "MARKET",
+   "entry": 1.26731,
+   "sl": 1.2698478571428573,
+   "tp": 1.2622342857142852,
+   "ts": 1798820192,
    "status": "open",
    "r": null,
    "net": null,
