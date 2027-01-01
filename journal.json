@@ -4504,6 +4504,23 @@
    "r": null,
    "net": null,
    "end_ts": null
+  },
+  {
+   "id": "USDJPY|15m|swing_return|BUY|1798832828",
+   "sym": "USDJPY",
+   "ticker": "USDJPY=X",
+   "tf": "15m",
+   "strat": "swing_return",
+   "side": "BUY",
+   "order": "LIMIT",
+   "entry": 163.0029,
+   "sl": 162.89479135714285,
+   "tp": 163.3272259285715,
+   "ts": 1798832828,
+   "status": "pending",
+   "r": null,
+   "net": null,
+   "end_ts": null
   }
  ],
  "last_report": 1798437988
