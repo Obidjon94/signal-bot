@@ -4432,10 +4432,10 @@
    "sl": 1.0543615714285715,
    "tp": 1.0536352857142852,
    "ts": 1798821092,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "win",
+   "r": 3.0,
+   "net": 2.339,
+   "end_ts": 1798823700
   },
   {
    "id": "GBPUSD|15m|swing_return|SELL|1798821092",
@@ -4466,10 +4466,10 @@
    "sl": 163.13522642857143,
    "tp": 162.9930939285714,
    "ts": 1798823792,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798824600
   }
  ],
  "last_report": 1798437988
