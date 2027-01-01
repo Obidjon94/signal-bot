@@ -3837,10 +3837,10 @@
    "sl": 1.0580454285714287,
    "tp": 1.0499291428571425,
    "ts": 1798735801,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "loss",
+   "r": -1.0,
+   "net": -1.044,
+   "end_ts": 1798841700
   },
   {
    "id": "USDJPY|15m|swing_return|BUY|1798740001",
