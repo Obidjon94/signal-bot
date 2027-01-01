@@ -3922,10 +3922,10 @@
    "sl": 3596.7514935714285,
    "tp": 3563.997651071428,
    "ts": 1798743601,
-   "status": "pending",
+   "status": "cancelled",
    "r": null,
    "net": null,
-   "end_ts": null
+   "end_ts": 1798790400
   },
   {
    "id": "EURUSD|4h|reversal|SELL|1798747500",
