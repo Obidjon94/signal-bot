@@ -4058,10 +4058,10 @@
    "sl": 163.08650157142858,
    "tp": 162.8838350714286,
    "ts": 1798760726,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "win",
+   "r": 2.0,
+   "net": 1.822,
+   "end_ts": 1798767000
   },
   {
    "id": "GBPUSD|15m|reversal|BUY|1798764626",
@@ -4075,10 +4075,10 @@
    "sl": 1.2658042857142857,
    "tp": 1.2674392857142858,
    "ts": 1798764626,
-   "status": "open",
-   "r": null,
-   "net": null,
-   "end_ts": null
+   "status": "win",
+   "r": 2.0,
+   "net": 1.725,
+   "end_ts": 1798767000
   }
  ],
  "last_report": 1798437988
